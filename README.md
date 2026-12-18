@@ -31,6 +31,25 @@ Both use `m = 2` (sequence numbers 0..3) and a 1.5 MB demo file split into 5 pac
    | **choose another file** | Transfers a different file instead of the built-in demo file |
 4. Read the display: the time-sequence diagram (blue = data packet, green = ACK, orange = timeout / resend, red = loss), the sender window (`S_f`, `S_n`, `N`) and the receiver window (`R_n`, size 1) below it.
 
+## How to run in VS Code
+
+1. Install [VS Code](https://code.visualstudio.com/), [Node.js](https://nodejs.org/) and [Python](https://www.python.org/downloads/) (tick *Add Python to PATH* during installation).
+2. Open VS Code → **File → Open Folder…** and select the project folder (the one that contains `index.html`).
+3. **Run the web simulator**
+   - Install the **Live Server** extension (Extensions icon, search "Live Server", Install).
+   - Right-click `index.html` in the Explorer → **Open with Live Server**. The simulator opens in the browser at `http://127.0.0.1:5500`.
+   - Without the extension you can also right-click `index.html` → **Reveal in File Explorer** and double-click it.
+4. **Run the tests and rebuild** – open the terminal with **Terminal → New Terminal** (`` Ctrl+` ``) and type:
+   ```
+   npm install
+   npm test
+   npm run build
+   ```
+5. **Run the Python versions**
+   - Install the **Python** extension (Microsoft).
+   - Open `gbn_simple.py` or `gbn_protocol.py` and press the **Run Python File** button (▷) at the top right, or type `python gbn_simple.py` in the terminal.
+   - The output appears in the terminal panel at the bottom.
+
 ## Rebuild the app (optional)
 
 ```
